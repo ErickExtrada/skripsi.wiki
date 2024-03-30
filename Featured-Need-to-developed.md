@@ -1,0 +1,2 @@
+- Create featured for autofil harga by name barang
+- After request order ke pengelola, quantity stock berkurang
