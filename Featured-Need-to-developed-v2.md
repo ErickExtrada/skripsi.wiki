@@ -29,6 +29,7 @@ melihat status tracking
 Surat jalan: untuk surat jalan nantinya jika statusnya udah siap dikirim maka surat jalan baru bisa di click atau baru tersedia
 surat jalan ini juga nantinya bisa di download format pdf.
 ![4](https://github.com/ErickExtrada/skripsi/assets/86556550/876a7b76-7a10-495e-a9f5-9829d1f57ebb)
+Daftar Barang(done)
 ![3](https://github.com/ErickExtrada/skripsi/assets/86556550/91383d66-1919-4e8e-9d58-b26d7b51f801)
 ![2](https://github.com/ErickExtrada/skripsi/assets/86556550/cb9bdaa1-2f05-4a8c-9a95-14ab979848eb)
 ![1](https://github.com/ErickExtrada/skripsi/assets/86556550/9f9abb0c-c238-459f-ae1b-8a41c19c605d)
