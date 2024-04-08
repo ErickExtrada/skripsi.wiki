@@ -2,9 +2,11 @@ Login error untuk pengelola gudang
 ubah quantity jadi integral
 
 Fitur:
+
 Daftar barang (Admin) : Menampilkan nama-nama barang, quantity, dan harga awal(bukan total)
 Pengiriman barang : untuk mengirimkan barang jadi bisa di tambahkan banyak item berdasarkan nama barang 
 jika membuat pengiriman barang quantity yang ada di stock barang berkurang
+
 isi dari pengiriman barang :
 - Kategori barang
 - Nama barang
